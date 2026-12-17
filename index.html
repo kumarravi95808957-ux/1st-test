@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <title>PHYSIX — Ultimate Parkour</title>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="loading"><div class="loader"></div><b>PHYSIX</b><span>BUILDING YOUR COURSE…</span></div>
+  <div id="hud">
+    <div class="topbar">
+      <div class="brand">PHYSIX <small>ROOFTOP RUN</small></div>
+      <div class="stats"><span id="level">LEVEL 01</span><span id="timer">00:00.0</span></div>
+    </div>
+    <div id="toast">REACH THE CHECKPOINT</div>
+    <div class="progress"><i id="progress"></i></div>
+    <div class="touch-ui">
+      <div id="joystick" class="joystick"><div id="stick"></div></div>
+      <div class="actions">
+        <button id="run" class="action run">RUN</button>
+        <button id="jump" class="action jump">JUMP</button>
+      </div>
+    </div>
+    <div id="start-screen" class="screen">
+      <div class="panel">
+        <div class="eyebrow">MOBILE PARKOUR PROTOTYPE</div>
+        <h1>PHYSIX<span>.</span></h1>
+        <p>Run the rooftops. Time your jumps. Reach the finish.</p>
+        <button id="start" class="primary">START RUN</button>
+        <small>Landscape recommended · Drag to look</small>
+      </div>
+    </div>
+    <div id="finish-screen" class="screen hidden">
+      <div class="panel">
+        <div class="eyebrow">COURSE COMPLETE</div><h1>YOU DID IT<span>!</span></h1>
+        <p id="final-time">Your time: 00:00.0</p>
+        <button id="again" class="primary">RUN AGAIN</button>
+      </div>
+    </div>
+    <div id="pause-hint">DRAG TO LOOK</div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
